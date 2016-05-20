@@ -7,14 +7,14 @@ In this example all repos listed except datahub will be cloned
 `.reposync.json`
 ```json
 {
-  "repos": {
-    "bizjournals/api": true,
-    "bizjournals/bizjournals": true,
-    "bizjournals/bizjadmin": true,
-    "bizjournals/bizjzendcore": true,
-    "bizjournals/cms": true,
-    "bizjournals/scripts": true,
-    "bizjournals/datahub": false
+  "source": {
+    "type": "gitlab",
+    "url": "https://gitlab.com/api/v3/",
+    "token": "xxxxxxxxxxxxxxxxxxxx",
+    "repos": {
+      "justin-robinson/reposync": true,
+      "justin-robinson/scoop": true
+    }
   }
 }
 ```
