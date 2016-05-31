@@ -41,7 +41,7 @@ for _, repoUrl := range r.RepoUrls {
 
 ```
 
-[1]: https://github.com/justin-robinson/reposync/blob/master/lib/gitResourcePool.go
-[2]: https://github.com/justin-robinson/reposync/blob/master/lib/reposync.go
+[1]: https://github.com/justin-robinson/reposync/blob/master/lib/pool/gitResourcePool.go
+[2]: https://github.com/justin-robinson/reposync/blob/master/lib/reposync/reposync.go
 [3]: https://github.com/justin-robinson/reposync/blob/master/lib/pool/gitResource.go
 [4]: https://github.com/justin-robinson/reposync/blob/master/lib/git/repo.go
